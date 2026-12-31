@@ -1,0 +1,18 @@
+{
+  "name": "Gremlinz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.3.1",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "Gmlz",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/gremlinz-arm32.so",
+  "file64": "VST/gremlinz-arm64.so",
+  "description": "A six-voice digital-into-warm-filter synthesizer that can also play and control the hardware synth it follows. One panel, three ways: Inside plays our own engine, Hardware sends notes and 42 controls to the synth over USB, a 5-pin port or a MIDI track and follows its knobs, Both does the two at once. Two oscillators, a resonant two-pole filter that sings, a cycling envelope, two LFOs with step shapes, a 7 x 13 matrix and two macros. Early version: six of the oscillator types are built, no effects or arpeggiator yet.",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf/cratez",
+  "license": "MIT"
+}

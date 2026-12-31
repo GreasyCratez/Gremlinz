@@ -1,0 +1,722 @@
+{
+ "format": 1,
+ "device": "6-voice hybrid synth, 37 and 49 key models",
+ "firmware_checked": "manual 4.0.1 (37 keys, latest); firmware 5.0.1 table (community)",
+ "date": "2026-12-23",
+ "resolution": "7 bit. No NRPN, RPN parameter map, 14-bit CC pair or parameter SysEx is documented anywhere we looked.",
+ "count_documented_cc": 41,
+ "parameters": [
+  {
+   "key": "mod_wheel",
+   "name": "Mod Wheel",
+   "section": "Performance",
+   "type": "continuous",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    1
+   ],
+   "bipolar": false,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart"
+  },
+  {
+   "key": "sustain",
+   "name": "Sustain pedal",
+   "section": "Performance",
+   "type": "switch",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    64
+   ],
+   "bipolar": false,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart",
+   "note": "0 / 127 used by the owner's working controller; the threshold is not documented"
+  },
+  {
+   "key": "glide",
+   "name": "Glide",
+   "section": "Voice",
+   "type": "continuous",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    5
+   ],
+   "bipolar": false,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart"
+  },
+  {
+   "key": "osc1_tune",
+   "name": "Osc 1 Tune",
+   "section": "Osc 1",
+   "type": "bipolar",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    70
+   ],
+   "bipolar": true,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart",
+   "note": "Range -48..+48 semitones (manual section 5.1). Rounding of the 7-bit value to a semitone is an open item: two plausible scalings disagree for 11 of the 97 semitones"
+  },
+  {
+   "key": "osc1_wave",
+   "name": "Osc 1 Wave",
+   "section": "Osc 1",
+   "type": "continuous",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    14
+   ],
+   "bipolar": false,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart",
+   "note": "Meaning depends on the oscillator Type; for list-like engines it steps"
+  },
+  {
+   "key": "osc1_timbre",
+   "name": "Osc 1 Timbre",
+   "section": "Osc 1",
+   "type": "continuous",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    15
+   ],
+   "bipolar": false,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart",
+   "note": "Meaning depends on the oscillator Type; for list-like engines it steps"
+  },
+  {
+   "key": "osc1_shape",
+   "name": "Osc 1 Shape",
+   "section": "Osc 1",
+   "type": "continuous",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    16
+   ],
+   "bipolar": false,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart",
+   "note": "Meaning depends on the oscillator Type; for list-like engines it steps"
+  },
+  {
+   "key": "osc1_volume",
+   "name": "Osc 1 Volume",
+   "section": "Osc 1",
+   "type": "continuous",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    17
+   ],
+   "bipolar": false,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart"
+  },
+  {
+   "key": "osc2_tune",
+   "name": "Osc 2 Tune",
+   "section": "Osc 2",
+   "type": "bipolar",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    73
+   ],
+   "bipolar": true,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart",
+   "note": "Range -48..+48 semitones (manual section 5.1). Rounding of the 7-bit value to a semitone is an open item: two plausible scalings disagree for 11 of the 97 semitones"
+  },
+  {
+   "key": "osc2_wave",
+   "name": "Osc 2 Wave",
+   "section": "Osc 2",
+   "type": "continuous",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    18
+   ],
+   "bipolar": false,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart",
+   "note": "Meaning depends on the oscillator Type; for list-like engines it steps"
+  },
+  {
+   "key": "osc2_timbre",
+   "name": "Osc 2 Timbre",
+   "section": "Osc 2",
+   "type": "continuous",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    19
+   ],
+   "bipolar": false,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart",
+   "note": "Meaning depends on the oscillator Type; for list-like engines it steps"
+  },
+  {
+   "key": "osc2_shape",
+   "name": "Osc 2 Shape",
+   "section": "Osc 2",
+   "type": "continuous",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    20
+   ],
+   "bipolar": false,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart",
+   "note": "Meaning depends on the oscillator Type; for list-like engines it steps"
+  },
+  {
+   "key": "osc2_volume",
+   "name": "Osc 2 Volume",
+   "section": "Osc 2",
+   "type": "continuous",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    21
+   ],
+   "bipolar": false,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart",
+   "note": "For an Osc 2 processor type this is dry/wet"
+  },
+  {
+   "key": "cutoff",
+   "name": "Cutoff",
+   "section": "Filter",
+   "type": "continuous",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    74
+   ],
+   "bipolar": false,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart",
+   "note": "Roughly 20 Hz to 20 kHz (manual section 6.2.2); curve not published"
+  },
+  {
+   "key": "resonance",
+   "name": "Resonance",
+   "section": "Filter",
+   "type": "continuous",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    71
+   ],
+   "bipolar": false,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart"
+  },
+  {
+   "key": "vcf_env",
+   "name": "Filter Env Amount",
+   "section": "Filter",
+   "type": "bipolar",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    24
+   ],
+   "bipolar": true,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart"
+  },
+  {
+   "key": "velo_vcf",
+   "name": "Velocity to Filter Env",
+   "section": "Filter",
+   "type": "continuous",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    94
+   ],
+   "bipolar": false,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart",
+   "note": "Chart name: Velocity Env Mod. Param 198 'Velo > VCF' in the firmware (community)"
+  },
+  {
+   "key": "cyc_rise_shape",
+   "name": "Cycling Env Rise Shape",
+   "section": "Cycling Env",
+   "type": "continuous",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    68
+   ],
+   "bipolar": false,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart",
+   "note": "50 % is linear"
+  },
+  {
+   "key": "cyc_rise",
+   "name": "Cycling Env Rise",
+   "section": "Cycling Env",
+   "type": "continuous",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    76
+   ],
+   "bipolar": false,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart"
+  },
+  {
+   "key": "cyc_fall",
+   "name": "Cycling Env Fall",
+   "section": "Cycling Env",
+   "type": "continuous",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    77
+   ],
+   "bipolar": false,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart"
+  },
+  {
+   "key": "cyc_hold",
+   "name": "Cycling Env Hold / Sustain",
+   "section": "Cycling Env",
+   "type": "continuous",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    78
+   ],
+   "bipolar": false,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart"
+  },
+  {
+   "key": "cyc_fall_shape",
+   "name": "Cycling Env Fall Shape",
+   "section": "Cycling Env",
+   "type": "continuous",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    69
+   ],
+   "bipolar": false,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart",
+   "note": "50 % is linear"
+  },
+  {
+   "key": "env_attack",
+   "name": "Attack",
+   "section": "Envelope",
+   "type": "continuous",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    80
+   ],
+   "bipolar": false,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart"
+  },
+  {
+   "key": "env_decay",
+   "name": "Decay",
+   "section": "Envelope",
+   "type": "continuous",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    81
+   ],
+   "bipolar": false,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart"
+  },
+  {
+   "key": "env_sustain",
+   "name": "Sustain Level",
+   "section": "Envelope",
+   "type": "continuous",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    82
+   ],
+   "bipolar": false,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart"
+  },
+  {
+   "key": "env_release",
+   "name": "Release",
+   "section": "Envelope",
+   "type": "continuous",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    83
+   ],
+   "bipolar": false,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart"
+  },
+  {
+   "key": "lfo1_rate",
+   "name": "LFO 1 Rate",
+   "section": "LFO 1",
+   "type": "continuous",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    85
+   ],
+   "bipolar": false,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart",
+   "note": "The same CC sets the free rate (0.015-100 Hz) or the synced division, whichever the preset uses (community)"
+  },
+  {
+   "key": "lfo2_rate",
+   "name": "LFO 2 Rate",
+   "section": "LFO 2",
+   "type": "continuous",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    87
+   ],
+   "bipolar": false,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart",
+   "note": "As LFO 1 Rate"
+  },
+  {
+   "key": "fx1_time",
+   "name": "FX 1 Time",
+   "section": "FX 1",
+   "type": "continuous",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    22
+   ],
+   "bipolar": false,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart",
+   "note": "Meaning depends on the effect type"
+  },
+  {
+   "key": "fx1_intensity",
+   "name": "FX 1 Intensity",
+   "section": "FX 1",
+   "type": "continuous",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    23
+   ],
+   "bipolar": false,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart",
+   "note": "Meaning depends on the effect type"
+  },
+  {
+   "key": "fx1_amount",
+   "name": "FX 1 Amount",
+   "section": "FX 1",
+   "type": "continuous",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    25
+   ],
+   "bipolar": false,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart",
+   "note": "Meaning depends on the effect type"
+  },
+  {
+   "key": "fx2_time",
+   "name": "FX 2 Time",
+   "section": "FX 2",
+   "type": "continuous",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    26
+   ],
+   "bipolar": false,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart",
+   "note": "Meaning depends on the effect type"
+  },
+  {
+   "key": "fx2_intensity",
+   "name": "FX 2 Intensity",
+   "section": "FX 2",
+   "type": "continuous",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    27
+   ],
+   "bipolar": false,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart",
+   "note": "Meaning depends on the effect type"
+  },
+  {
+   "key": "fx2_amount",
+   "name": "FX 2 Amount",
+   "section": "FX 2",
+   "type": "continuous",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    28
+   ],
+   "bipolar": false,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart",
+   "note": "Meaning depends on the effect type"
+  },
+  {
+   "key": "fx3_time",
+   "name": "FX 3 Time",
+   "section": "FX 3",
+   "type": "continuous",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    29
+   ],
+   "bipolar": false,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart",
+   "note": "Meaning depends on the effect type"
+  },
+  {
+   "key": "fx3_intensity",
+   "name": "FX 3 Intensity",
+   "section": "FX 3",
+   "type": "continuous",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    30
+   ],
+   "bipolar": false,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart",
+   "note": "Meaning depends on the effect type"
+  },
+  {
+   "key": "fx3_amount",
+   "name": "FX 3 Amount",
+   "section": "FX 3",
+   "type": "continuous",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    31
+   ],
+   "bipolar": false,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart",
+   "note": "Meaning depends on the effect type"
+  },
+  {
+   "key": "seq_gate",
+   "name": "Arp / Seq Gate",
+   "section": "Arp / Seq",
+   "type": "continuous",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    115
+   ],
+   "bipolar": false,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart"
+  },
+  {
+   "key": "seq_spice",
+   "name": "Spice",
+   "section": "Arp / Seq",
+   "type": "continuous",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    116
+   ],
+   "bipolar": false,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart"
+  },
+  {
+   "key": "macro1",
+   "name": "Macro 1",
+   "section": "Macros",
+   "type": "continuous",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    117
+   ],
+   "bipolar": false,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart",
+   "note": "Moves up to 4 destinations stored in the preset; Oscillator Type is an allowed destination (manual sections 8.5.5, 13.3.1)"
+  },
+  {
+   "key": "macro2",
+   "name": "Macro 2",
+   "section": "Macros",
+   "type": "continuous",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    118
+   ],
+   "bipolar": false,
+   "confidence": "documented",
+   "models": "37 (chart); 49 presumed the same, its manual prints no chart",
+   "note": "As Macro 1"
+  },
+  {
+   "key": "filter_fm",
+   "name": "Filter FM",
+   "section": "Filter",
+   "type": "bipolar",
+   "min": 0,
+   "max": 127,
+   "encoding": "cc",
+   "number": [
+    79
+   ],
+   "bipolar": true,
+   "also": [],
+   "confidence": "community",
+   "models": "49 only",
+   "note": "Transmit table only; that the synth also RECEIVES it is not proven and it is not in any manual. Off unless the owner picks the 49 model."
+  },
+  {
+   "key": "preset",
+   "name": "Preset",
+   "section": "Preset",
+   "type": "integer",
+   "min": 1,
+   "max": 512,
+   "encoding": "bank+program",
+   "number": [
+    0
+   ],
+   "bipolar": false,
+   "confidence": "documented (sequence); community (bank number goes in CC 0, values 0, 1, 2 confirmed on hardware)",
+   "models": "37 and 49",
+   "note": "CC 0 = (preset-1) div 128, then Program Change (preset-1) mod 128. Needs Utility > MIDI > Program Change = On."
+  }
+ ],
+ "messages": [
+  {
+   "key": "note",
+   "name": "Note on / off",
+   "status": "9n / 8n",
+   "direction": "rx+tx",
+   "confidence": "documented"
+  },
+  {
+   "key": "pitch_bend",
+   "name": "Pitch bend",
+   "status": "En",
+   "direction": "rx+tx",
+   "confidence": "documented"
+  },
+  {
+   "key": "channel_pressure",
+   "name": "Channel aftertouch",
+   "status": "Dn",
+   "direction": "rx+tx",
+   "confidence": "documented"
+  },
+  {
+   "key": "poly_pressure",
+   "name": "Polyphonic aftertouch",
+   "status": "An",
+   "direction": "rx",
+   "confidence": "documented"
+  },
+  {
+   "key": "clock",
+   "name": "MIDI clock, start, continue, stop",
+   "status": "F8 FA FB FC",
+   "direction": "rx+tx",
+   "confidence": "documented (clock and transport settings); receive verified by a community project"
+  }
+ ]
+}

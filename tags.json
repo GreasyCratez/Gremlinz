@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "gremlinz",
+  "kind": "instrument",
+  "style": "polysynth",
+  "family": "Synth",
+  "tags": [
+    "digital",
+    "mod-matrix",
+    "polyphonic",
+    "modulation",
+    "midi-cc",
+    "keys",
+    "bass",
+    "lead"
+  ],
+  "clap": [
+    "instrument",
+    "synthesizer",
+    "stereo"
+  ],
+  "vst3": "Instrument|Synth"
+}
